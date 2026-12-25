@@ -1,0 +1,96 @@
+{
+  "schema_version": 2,
+  "profile_confirmed": false,
+  "server": "CN_official",
+  "timezone": "Asia/Shanghai",
+  "daily_reset_hour": 4,
+  "capture_max_age_seconds": 45,
+  "device": {
+    "adb_path": "",
+    "manager_path": null,
+    "instance_index": 0,
+    "adb_serial": null,
+    "package_name": "com.RoamingStar.BlueArchive",
+    "expected_screenshot_size": [
+      1600,
+      900
+    ]
+  },
+  "account": {
+    "expected_player_name": "",
+    "expected_uid": ""
+  },
+  "storage": {
+    "output_dir": "./bluearchive-data"
+  },
+  "budgets": {
+    "premium": 0
+  },
+  "daily": {
+    "mail": {
+      "enabled": true
+    },
+    "club": {
+      "enabled": true
+    },
+    "cafe": {
+      "enabled": true,
+      "visit_both": true,
+      "interact_every_current_visitor": true,
+      "min_zoom": true
+    },
+    "cafe_profit": {
+      "enabled": true
+    },
+    "lessons": {
+      "enabled": false,
+      "ticket_scope": "existing",
+      "location_priority": [],
+      "character_priority": [],
+      "fallback": "ask_current_user_once"
+    },
+    "normal_credit_shop": {
+      "enabled": false,
+      "selection": "user_selected_goods",
+      "max_credits_spend": 0
+    },
+    "bounty": {
+      "enabled": false,
+      "ticket_scope": "existing",
+      "map": null,
+      "stage_number": null,
+      "stage_name": null,
+      "allow_AP_cost": false
+    },
+    "scrimmage": {
+      "enabled": false,
+      "ticket_scope": "existing",
+      "stage_policy": "highest_current_three_star_each_academy",
+      "distribution": "balanced",
+      "allow_AP_cost": false
+    },
+    "arena": {
+      "enabled": false,
+      "matches": 1,
+      "keep_existing_team": true,
+      "quick_skip": true,
+      "claim_time_reward": true,
+      "claim_daily_reward_if_available": true
+    },
+    "task_rewards": {
+      "enabled": true,
+      "claim_daily": true,
+      "claim_weekly": true,
+      "claim_stage_if_eligible": true
+    },
+    "manufacture": {
+      "enabled": false
+    },
+    "event_sweeping": {
+      "enabled": false
+    }
+  },
+  "finish": {
+    "page": "home_or_current_user_selected_page"
+  }
+}

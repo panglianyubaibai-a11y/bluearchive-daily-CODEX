@@ -1,0 +1,107 @@
+{
+  "title": "分享者的蔚蓝档案每日偏好，可复制后由接收者选用",
+  "notice": "偏好示例，无设备、账号、当日名单和库存。接收者选择本预设并授权本次每日后生效。交流会只用现有券及对应关卡确认窗列明的普通体力。常规商店以当前全选合法商品的金币报价为范围，若另有固定预算则取较低上限。",
+  "budgets": {
+    "premium": 0
+  },
+  "daily": {
+    "mail": {
+      "enabled": true,
+      "oldest_expiring_AP_first_if_capacity_allows": true
+    },
+    "club": {
+      "enabled": true
+    },
+    "cafe": {
+      "enabled": true,
+      "visit_both": true,
+      "interact_every_current_visitor": true,
+      "min_zoom": true,
+      "verify_against_current_roster": true,
+      "invite": false,
+      "gift": false
+    },
+    "cafe_profit": {
+      "enabled": true
+    },
+    "lessons": {
+      "enabled": true,
+      "ticket_scope": "all_existing",
+      "location_priority": [
+        "崔尼蒂广场区"
+      ],
+      "character_priority": [
+        "未花（泳装）"
+      ],
+      "fallback": "地点优先，崔尼蒂广场优先，余券给区内今天可选房间",
+      "buy_extra_tickets": false
+    },
+    "normal_credit_shop": {
+      "enabled": true,
+      "selection": "all_current_credit_goods",
+      "currency": "credits",
+      "max_credits_spend": null,
+      "quote_policy": "当次已核对的金币商品与实时总价，以余额、接收者预算为上限",
+      "purchase_character_shards": false
+    },
+    "tactical_drinks": {
+      "enabled": false,
+      "allowed_AP_sizes": [],
+      "max_tactical_coins_spend": 0
+    },
+    "tactical_refresh": {
+      "enabled": false,
+      "max_refreshes": 0
+    },
+    "bounty": {
+      "enabled": true,
+      "ticket_scope": "all_existing",
+      "map": "沙漠铁路",
+      "stage_number": 7,
+      "stage_name": "废弃火车G",
+      "require_three_stars": true,
+      "allow_AP_cost": false,
+      "buy_extra_tickets": false
+    },
+    "scrimmage": {
+      "enabled": true,
+      "ticket_scope": "all_existing",
+      "stage_policy": "highest_current_three_star_each_academy",
+      "distribution": "balanced",
+      "allow_AP_cost": true,
+      "AP_policy": "仅限本院本次使用现有券所对应的普通行动点，按实时确认窗核验，余额不足不得补购",
+      "buy_AP": false,
+      "buy_extra_tickets": false
+    },
+    "arena": {
+      "enabled": true,
+      "matches": 1,
+      "skip_if_daily_already_complete": true,
+      "keep_existing_team": true,
+      "quick_skip": true,
+      "claim_time_reward": true,
+      "claim_daily_reward_if_available": true,
+      "buy_extra_tickets": false
+    },
+    "task_rewards": {
+      "enabled": true,
+      "claim_daily": true,
+      "claim_weekly": true,
+      "claim_stage_if_eligible": true
+    },
+    "manufacture": {
+      "enabled": false,
+      "confirm_auto_start": false
+    },
+    "event_sweeping": {
+      "enabled": false
+    }
+  },
+  "finish": {
+    "page": "当前仍开放的活动任务列表，指定关卡附近",
+    "stage_number": 11,
+    "event_name": null,
+    "if_closed": "若无开放活动则停在主页；目标关卡未开放则报告实际停留页面",
+    "enter_stage": false
+  }
+}

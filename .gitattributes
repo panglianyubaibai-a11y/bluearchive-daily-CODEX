@@ -1,0 +1,4 @@
+* text=auto eol=lf
+*.zip binary
+dist/BlueArchive-Codex-V5.md -text
+dist/SHA256SUMS.txt -text

@@ -1,0 +1,4 @@
+interface:
+  display_name: "蔚蓝档案每日与总力战"
+  short_description: "按偏好做每日，拆总力战攻略轴，从实测学习等待时间并核验与回退"
+  default_prompt: "使用 $bluearchive-daily，按已选方案完成这次每日，核对领奖、体力邮件和停留位置。"
